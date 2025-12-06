@@ -26,26 +26,17 @@ RAM ≥ 32GB for comfort
 g6
 NVIDIA L4 (24 GB)
 Best value for 7–14B models in prod / POCs
-
 Start with g6.xlarge or g5.xlarge (single GPU, cheap enough for experiments).
 AWS Deep Learning AMI (GPU, PyTorch) – it already has CUDA, drivers, conda, etc. configured.
-
 Start: g6.xlarge with Llama-3-8B on vLLM for POCs and demos.
-
 Scale: Move to p4d / p5 when you want to talk about:
-
 multi-tenant traffic
-
 70B models
-
 latency/throughput vs cost
-
 If you’d like, next step I can draft a README.md for your GitHub repo:
-
 infra/aws-gpu/README.md explaining:
-
 how to launch g6/p4/p5
-
 how to run vLLM
-
 how your fraud detection microservice talks to it.
+
+//https://chatgpt.com/s/t_69344e3027108191909e7b6171158ab2
